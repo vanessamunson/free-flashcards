@@ -17,8 +17,10 @@ export default function Dashboard() {
       <section className="w-full space-y-8">
         <div className="flex gap-8">
           <div className="flex items-center text-sm rounded flex-1">
-            <button className="bg-neutral-600 hover:bg-neutral-700 rounded-tl rounded-bl hover:cursor-pointer"><Search className="w-5 h-5 m-2" color="#FCF0D4" /></button>
-            <input className="w-full py-2 px-4 bg-[#FCF0D4] text-neutral-600 rounded-tr rounded-br" placeholder="Search for a set..." />
+            <button className="bg-neutral-800 hover:bg-neutral-900 rounded-tl rounded-bl hover:cursor-pointer">
+              <Search className="w-5 h-5 m-2" color="#FCF0D4" />
+            </button>
+            <input className="w-full py-2 px-4 bg-[#FFFBEB] text-neutral-600 rounded-tr rounded-br" placeholder="Search for a set..." />
           </div>
 
           <button className="flex items-center gap-2 bg-emerald-600 px-4 rounded hover:bg-emerald-700 hover:cursor-pointer">
@@ -27,7 +29,7 @@ export default function Dashboard() {
           </button>
         </div>
 
-        <div className="bg-[#FCF0D4] text-neutral-500 shadow-lg text-sm flex flex-col justify-center items-center gap-2 p-8 rounded">
+        <div className="bg-[#FFFBEB] text-gray-400 shadow-lg text-sm flex flex-col justify-center items-center gap-2 p-8 rounded">
           <StretchHorizontal className="w-8 h-8" />
           No sets to show.
         </div>
